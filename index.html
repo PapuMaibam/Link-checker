@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Safe Link Checker</title>
+  <style>
+    body {background: #0f172a;
+         color: #f1f5f9;
+         font-family: Arial, sans-serif;
+         margin:0;
+         display:flex;
+         justify-content:center;
+         align-items:center;
+         height:100vh;}
+    .container {
+        background: #1e293b;
+        padding: 20px;
+        border-radius: 12px;
+        width: 400px;
+        text-align:center;
+        box-shadow:0 4px 20px rgba(0,0,0,0.5);
+            }
+    h1 {
+        margin-bottom: 20px;
+        font-size: 20px;
+        }
+    input {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        border: none;
+        margin-bottom: 12px;
+        }
+    button {
+        padding: 10px 20px;
+        background: #2563eb;
+        color: white;
+        border:none;
+        border-radius: 8px;
+        cursor:pointer;
+            }
+    button:hover {
+        background: #1d4ed8;
+    }
+    .result {
+        margin-top: 15px;
+        font-size: 16px;
+        font-weight: bold;
+        }
+    .safe {
+        color: #10b981;
+    }
+    .unsafe {
+        color: #ef4444;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Safe Link Checker</h1>
+    <input type="url" id="urlInput" placeholder="Enter a URL to check...">
+    <button onclick="checkLink()">Check Safety</button>
+    <div class="result" id="result"></div>
+  </div>  
+</body>
+</html>
